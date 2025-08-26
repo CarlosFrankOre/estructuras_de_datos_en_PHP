@@ -73,4 +73,26 @@ function imprimirPiramide($altura) {
 $alturaPiramide = 5;
 print("<br><b>Ejercicio 4:  Problema de Pirámide de Asteriscos:</b><br>");
 imprimirPiramide($alturaPiramide . "<br>");
+
+//Segunda forma de pirámide de asteríscos, de forma centrada
+function imprimirPiramideCentrada($altura) {
+  $ancho_total = (2 * $altura - 1);
+  $piramide_string = ""; // Cadena para construir la pirámide
+
+  for ($i = 1; $i <= $altura; $i++) {
+    $asteriscos = str_repeat("*", (2 * $i - 1));
+    $linea_centrada = str_pad($asteriscos, $ancho_total, " ", STR_PAD_BOTH);
+    $piramide_string .= $linea_centrada . "\n";
+  }
+  
+  // Imprimir toda la pirámide dentro de la etiqueta <pre>
+  echo "<pre>";
+  echo $piramide_string;
+  echo "</pre>";
+}
+
+// Ejemplo de uso
+$altura_piramide = 5;
+print("<br><b>Ejercicio 4:  Problema de Pirámide de Asteriscos CENTRADA:</b><br>");
+imprimirPiramideCentrada($altura_piramide);
 ?>
