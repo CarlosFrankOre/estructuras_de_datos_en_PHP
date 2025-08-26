@@ -31,4 +31,27 @@ print ("La lista invertida es: " . implode(", ", $arrayInvertido) . "<br><br>");
     print ("<b>Ejercicio 2:  Problema de Suma de Números Pares:</b><br>");
     print ("La lista original es: " . implode(", ", $arrayNumeros) . "<br>");
     echo "La suma de los números pares es: " . $sumaPares . "<br><br>";
+
+    //Función que tome una cadena de texto y devuelva un array asociativo que muestre la frecuencia de cada carácter en la cadena.
+    function contarFrecuenciaCaracteres($cadena) {
+    $frecuencia = [];
+    $caracteres = str_split($cadena);
+    foreach ($caracteres as $caracter) {
+        if (isset($frecuencia[$caracter])) {
+            $frecuencia[$caracter]++;
+        } else {
+            $frecuencia[$caracter] = 1;
+        }
+    }
+    return $frecuencia;
+}
+
+$cadenaTexto = "PHP y MySQL";
+$frecuenciaCaracteres = contarFrecuenciaCaracteres($cadenaTexto);
+print("<b>Ejercicio 3:  Problema de Frecuencia de Caracteres:</b><br>");
+print("La cadena original es: " . $cadenaTexto . "<br>");
+print("La frecuencia de cada carácter es:<br>");
+foreach ($frecuenciaCaracteres as $caracter => $cantidad) {
+    print("El carácter '" . $caracter . "' aparece " . $cantidad . " veces.<br>");
+}
 ?>
