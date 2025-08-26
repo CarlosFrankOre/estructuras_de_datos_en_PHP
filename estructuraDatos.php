@@ -1,16 +1,34 @@
 <?php
-    //Programa que tome un array de números y devuelva una nueva lista que contenga los mismos elementos en orden inverso
-    function invertirArray($array)
-    {
-        $arrayInvertido = [];
-        for ($i = count($array) - 1; $i >= 0; $i--) {
-            $arrayInvertido[] = $array[$i];
-        }
-        return $arrayInvertido;
+//Programa que tome un array de números y devuelva una nueva lista que contenga los mismos elementos en orden inverso
+function invertirArray($array)
+{
+    $arrayInvertido = [];
+    for ($i = count($array) - 1; $i >= 0; $i--) {
+        $arrayInvertido[] = $array[$i];
     }
-    $array = [1, 2, 3, 4, 5];
-    $arrayInvertido = invertirArray($array);
-    print ("<b>Ejercicio 1:  Problema de Lista Invertida:</b><br>");
-    print ("La lista original es: " . implode(", ", $array) . "<br>");
-    print ("La lista invertida es: " . implode(", ", $arrayInvertido) . "<br><br>");
+    return $arrayInvertido;
+}
+$array = [1, 2, 3, 4, 5];
+$arrayInvertido = invertirArray($array);
+print ("<b>Ejercicio 1:  Problema de Lista Invertida:</b><br>");
+print ("La lista original es: " . implode(", ", $array) . "<br>");
+print ("La lista invertida es: " . implode(", ", $arrayInvertido) . "<br><br>");
+
+//Script que sume todos los números pares en un array de números enteros.
+    function sumarPares($array)
+    {
+        $suma = 0;
+        foreach ($array as $numero) {
+            if ($numero % 2 == 0) {
+                $suma += $numero;
+            }
+        }
+        return $suma;
+    }
+
+    $arrayNumeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    $sumaPares = sumarPares($arrayNumeros);
+    print ("<b>Ejercicio 2:  Problema de Suma de Números Pares:</b><br>");
+    print ("La lista original es: " . implode(", ", $arrayNumeros) . "<br>");
+    echo "La suma de los números pares es: " . $sumaPares . "<br><br>";
 ?>
