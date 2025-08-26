@@ -54,4 +54,23 @@ print("La frecuencia de cada carácter es:<br>");
 foreach ($frecuenciaCaracteres as $caracter => $cantidad) {
     print("El carácter '" . $caracter . "' aparece " . $cantidad . " veces.<br>");
 }
+
+//Programa que utilice bucles anidados para imprimir un patrón de asteriscos en forma de pirámide.
+function imprimirPiramide($altura) {
+    for ($i = 1; $i <= $altura; $i++) {
+        // Imprimir espacios en blanco
+        for ($j = $i; $j < $altura; $j++) {
+            echo "&nbsp;";
+        }
+        // Imprimir asteriscos
+        for ($k = 1; $k <= (2 * $i - 1); $k++) {
+            echo "*";
+        }
+        echo "<br>";
+    }
+}
+
+$alturaPiramide = 5;
+print("<br><b>Ejercicio 4:  Problema de Pirámide de Asteriscos:</b><br>");
+imprimirPiramide($alturaPiramide . "<br>");
 ?>
